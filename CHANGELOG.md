@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## [2.6.1](https://github.com/matiusz/songbook/compare/v2.6.0...v2.6.1) (2026-12-30)
+
+
+### Poprawki
+
+* Chwyty do W lesie listopadowym ([9cb9c74](https://github.com/matiusz/songbook/commit/9cb9c74955ff3794e06d62d0ea22896128422cf0))
+* **Turystyczne:** chwyty do Belloniki z miastem ([395592f](https://github.com/matiusz/songbook/commit/395592fd19e6d37f09f9decd1d98d4d63c078c0c))
+* **Turystyczne:** Tekst do We wtorek w schronisku ([4c920f6](https://github.com/matiusz/songbook/commit/4c920f62a23d5fac20bf5e73757be03c05640298))
+
 ## [2.6.0](https://github.com/matiusz/songbook/compare/v2.5.0...v2.6.0) (2026-08-18)
 
 
